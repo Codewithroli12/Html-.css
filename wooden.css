@@ -1,0 +1,118 @@
+body{
+margin:0;
+font-family:Arial;
+background:linear-gradient(135deg,#ffd6e7,#fff0f6);
+text-align:center;
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+}
+
+h1{
+color:#ff4da6;
+margin-bottom:40px;
+}
+
+/* scene */
+
+.scene{
+position:relative;
+height:300px;
+}
+
+/* stylish wooden ball */
+
+.ball{
+width:140px;
+height:140px;
+border-radius:50%;
+
+/* pink wood texture */
+
+background: repeating-linear-gradient(
+45deg,
+#ffb6d9,
+#ffb6d9 10px,
+#ff8fc5 10px,
+#ff8fc5 20px
+);
+
+/* light effect */
+
+box-shadow:
+inset -15px -15px 25px rgba(0,0,0,0.3),
+inset 15px 15px 25px rgba(255,255,255,0.5),
+0 10px 30px rgba(255,105,180,0.5);
+
+/* animation */
+
+animation:
+bounce 1.6s ease-in-out infinite,
+spin 5s linear infinite;
+}
+
+/* floor */
+
+.floor{
+width:320px;
+height:18px;
+background:#ff9acb;
+border-radius:20px;
+margin-top:40px;
+box-shadow:0 0 15px pink;
+}
+
+/* shadow */
+
+.shadow{
+width:120px;
+height:18px;
+background:rgba(255,105,180,0.3);
+border-radius:50%;
+position:absolute;
+bottom:70px;
+filter:blur(6px);
+animation:shadowMove 1.6s infinite ease-in-out;
+}
+
+/* bounce */
+
+@keyframes bounce{
+
+0%{transform:translateY(0);}
+50%{transform:translateY(-130px);}
+100%{transform:translateY(0);}
+
+}
+
+/* spin */
+
+@keyframes spin{
+
+from{transform:rotate(0deg);}
+to{transform:rotate(360deg);}
+
+}
+
+/* shadow animation */
+
+@keyframes shadowMove{
+
+0%{
+transform:scale(1);
+opacity:0.4;
+}
+
+50%{
+transform:scale(0.6);
+opacity:0.2;
+}
+
+100%{
+transform:scale(1);
+opacity:0.4;
+}
+
+}

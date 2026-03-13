@@ -1,0 +1,104 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+/* Animated Background */
+
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+
+background:linear-gradient(270deg,#6a11cb,#2575fc,#6a11cb);
+background-size:400% 400%;
+
+animation:bgAnimation 8s ease infinite;
+}
+
+/* Background animation */
+
+@keyframes bgAnimation{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+
+/* Login Box */
+
+.login-container{
+
+background:white;
+padding:40px;
+width:300px;
+
+border-radius:10px;
+
+box-shadow:0 10px 30px rgba(0,0,0,0.2);
+
+text-align:center;
+
+/* box animation */
+
+animation:fadeIn 1s ease;
+}
+
+@keyframes fadeIn{
+
+from{
+opacity:0;
+transform:translateY(-50px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+
+/* Inputs */
+
+input{
+
+width:100%;
+padding:10px;
+margin:10px 0;
+
+border:1px solid #ccc;
+border-radius:5px;
+
+}
+
+/* Button */
+
+button{
+
+width:100%;
+padding:10px;
+
+border:none;
+
+background:#2575fc;
+color:white;
+
+border-radius:5px;
+
+cursor:pointer;
+
+transition:0.3s;
+
+}
+
+/* Hover animation */
+
+button:hover{
+
+background:#6a11cb;
+
+transform:scale(1.05);
+
+}
